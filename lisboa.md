@@ -3,3 +3,7 @@
 Lisboa ofrece todo. Hay una mezcla interesante y rara a la vez. Desde lo cultural hasta lo geográfico, es una ciudad europea que hay que conocer. 
 
 La capital portuguesa tiene un aire distinto al de otras grandes ciudades europeas: tiene un ritmo de vida más relajado por estar cerca de la playa, que por cierto son increíbles, bien grandes y buenas para hacer deportes acuáticos.
+## Recomedaciones 
+Para descubrir con comodidad la capital se necesitan al menos dos días enteros, por lo que con poco tiempo, se podría visitar en un fin de semana. Mi recomendación es que aprovechen más días para visitarla ya que hay hermosos lugares a sus alrededores que merecen la pena conocer, tales como Sintra, Setúbal, Sesimbra, Cascais entre otros.
+
+
