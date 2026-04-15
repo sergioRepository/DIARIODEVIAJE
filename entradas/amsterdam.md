@@ -7,3 +7,6 @@ El lado artístico y cultural están a flor de piel, ya que hay varios museos pa
 el Marítimo, el Rijksmuseum, entre otros, y por supuesto, la famosa Casa de Ana Frank.
 ## imagen
 ![amsterd](https://res.cloudinary.com/worldpackers/image/upload/c_limit,f_auto,q_auto,w_1140/hg5qof17izvydlszfrch)
+## Detalles
+Como es sabido, más allá de todo lo pintoresco e histórico que se puede
+ ver en Ámsterdam, está el legendario barrio rojo y los famosos coffee shop, que por lo menos en mi país llaman la atención.
