@@ -9,3 +9,5 @@ Se podría decir que Roma es un museo al aire libre, donde se encuentran ruinas,
 Según mi experiencia, lo más lindo de Roma es caminar y perderse por sus increíbles callecitas. 
 ## imagen
 ![roma](https://res.cloudinary.com/worldpackers/image/upload/c_limit,f_auto,q_auto,w_1140/omknajviovgwxqigwkxf)
+## Detalles
+Se puede encontrar música muy buena y una de las mejores gastronomías del mundo, y no sólo por la fama, sino también por la importancia que le dan a la comida. Por otro lado, hay un aire romántico en cada rincón, y una magia muy especial que la hacen una ciudad maravillosa.
