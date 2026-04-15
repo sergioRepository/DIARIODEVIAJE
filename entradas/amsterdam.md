@@ -5,3 +5,5 @@ Visualmente, es una ciudad muy pintoresca; tiene varios canales, hasta me animar
 ## Recomedaciones 
 El lado artístico y cultural están a flor de piel, ya que hay varios museos para visitar como 
 el Marítimo, el Rijksmuseum, entre otros, y por supuesto, la famosa Casa de Ana Frank.
+## imagen
+![amsterd](https://res.cloudinary.com/worldpackers/image/upload/c_limit,f_auto,q_auto,w_1140/hg5qof17izvydlszfrch)
