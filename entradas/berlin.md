@@ -9,4 +9,7 @@ Berlín es una ciudad multicultural, llena de propuestas artísticas y
   y por estar lleno de pinturas de distintos artistas, haciéndolo más interesante aún. 
   Por otro lado, es muy común la visita a los campos de concentración,
    recorrer el monumento al holocausto, y las puertas Brandeburgo.
+## imagen
+![berlin](https://res.cloudinary.com/worldpackers/image/upload/c_limit,f_auto,q_auto,w_1140/lazeixswbx6swpnhwpfy)
+
 
