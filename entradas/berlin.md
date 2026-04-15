@@ -11,5 +11,8 @@ Berlín es una ciudad multicultural, llena de propuestas artísticas y
    recorrer el monumento al holocausto, y las puertas Brandeburgo.
 ## imagen
 ![berlin](https://res.cloudinary.com/worldpackers/image/upload/c_limit,f_auto,q_auto,w_1140/lazeixswbx6swpnhwpfy)
+## Detalles
+Berlín está llena de galerías de arte, ya que se caracteriza por el arte urbano y alternativo,
+ es por eso que marca tendencia a nivel mundial en todos los aspectos relacionados con el diseño y la moda.
 
 
