@@ -7,3 +7,5 @@ La Fontana di Trevi, el Coliseo, el Panteón, el Vaticano, el Puente Sant'Angelo
 Se podría decir que Roma es un museo al aire libre, donde se encuentran ruinas, monumentos y construcciones tan imponentes que sorprenden.
 
 Según mi experiencia, lo más lindo de Roma es caminar y perderse por sus increíbles callecitas. 
+## imagen
+![roma](https://res.cloudinary.com/worldpackers/image/upload/c_limit,f_auto,q_auto,w_1140/omknajviovgwxqigwkxf)
