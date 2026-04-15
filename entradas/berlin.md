@@ -3,4 +3,10 @@
 Berlín es una ciudad multicultural, llena de propuestas artísticas y
  de monumentos históricos. Es uno de los destinos que más les gusta 
  a los jóvenes por la famosa vida nocturna que la envuelve.
+ ## Recomedaciones 
+ Por un lado, como es sabido, podemos encontrar el emblemático Muro de Berlín, 
+ que a mí me pareció muy chico e impactante a la vez, por su historia claramente,
+  y por estar lleno de pinturas de distintos artistas, haciéndolo más interesante aún. 
+  Por otro lado, es muy común la visita a los campos de concentración,
+   recorrer el monumento al holocausto, y las puertas Brandeburgo.
 
